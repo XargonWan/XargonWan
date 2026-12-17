@@ -1,3 +1,9 @@
+<h1 style="text-align: center;">
+  <a href="https://retrodeck.net" style="color: #9333ea; text-decoration: none !important;">
+    &gt; CHECK MY ONLINE PORTFOLIO &lt;
+  </a>
+</h1>
+
 # FOUNDER OF
 <a href="https://retrodeck.net"><img width="200" src="https://raw.githubusercontent.com/XargonWan/RetroDECK/main/res/icon.svg" alt="RetroDECK Icon"></a> 
 <a href="https://github.com/XargonWan/Synthetic_Heart"><img width="400" src="https://raw.githubusercontent.com/XargonWan/Synthetic_Heart/develop/docs/res/synth_banner.png" alt="Synthetic Heart Banner"></a>
